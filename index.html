@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bharani@portfolio: ~/dev — M. Sai Sri Bharani</title>
+  <meta name="description" content="Retro CRT Terminal Developer Portfolio of M. Sai Sri Bharani — AI Enthusiast, Data Analyst, Cybersecurity & Product Manager.">
+  
+  <!-- Monospace Fonts: JetBrains Mono & IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CRT Viewport Vignette & Overlay -->
+  <div class="crt-overlay" id="crtOverlay"></div>
+  <div class="crt-vignette"></div>
+
+  <!-- Main Pure Black Canvas Ambient Glows -->
+  <div class="canvas-glow glow-top-right"></div>
+  <div class="canvas-glow glow-left"></div>
+
+  <!-- Terminal Container Window -->
+  <div class="terminal-window">
+    
+    <!-- Terminal Header / Title Bar -->
+    <header class="terminal-header">
+      <div class="window-controls">
+        <span class="control-dot red" title="Close Session"></span>
+        <span class="control-dot yellow" id="toggleScanlines" title="Toggle CRT Scanlines"></span>
+        <span class="control-dot green" id="toggleAudio" title="Toggle Terminal Audio Sound"></span>
+      </div>
+      
+      <div class="window-title">
+        <span class="path-user">bharani</span><span class="path-sep">@</span><span class="path-host">portfolio</span><span class="path-colon">:</span><span class="path-dir">~/dev</span>
+      </div>
+
+      <nav class="window-nav">
+        <a href="#whoami" class="nav-link">~/hero</a>
+        <a href="#neofetch" class="nav-link">~/about</a>
+        <a href="#projects" class="nav-link">~/work</a>
+        <a href="#skills" class="nav-link">~/stack</a>
+        <a href="#certs" class="nav-link">~/certs</a>
+        <a href="#experience" class="nav-link">~/exp</a>
+        <a href="#contact" class="nav-link">~/contact</a>
+      </nav>
+
+      <div class="status-cluster">
+        <span class="status-dot-amber"></span>
+        <span class="status-text">AVAILABLE FOR WORK</span>
+      </div>
+    </header>
+
+    <!-- Terminal Body / Shell Session -->
+    <main class="terminal-body">
+
+      <!-- ================= (1) HERO SECTION: whoami --full ================= -->
+      <section id="whoami" class="shell-section">
+        <div class="cmd-prompt">
+          <span class="prompt-user">bharani</span><span class="prompt-host">~/dev</span> <span class="prompt-glyph">$</span> <span class="cmd-text">whoami --full</span>
+        </div>
+
+        <div class="hero-content">
+          <!-- Scoped Name Banner with font-size !important in CSS -->
+          <h1 class="hero-name-banner">M. SAI SRI BHARANI<span class="blinking-cursor">_</span></h1>
+          
+          <div class="hero-role-line">
+            <span class="role-arrow">&gt;</span> <span class="role-highlight">AI Enthusiast &amp; Data Analyst</span> <span class="role-dim">|</span> <span class="role-highlight">Agentic AI &amp; Cybersecurity</span>
+          </div>
+
+          <p class="hero-intro">
+            Mechatronics Engineer &amp; AI Product Strategist passionate about building <span class="hl-green">autonomous AI agent systems</span>, 
+            extracting actionable business insights from <span class="hl-green">complex datasets</span>, and securing modern digital infrastructure. 
+            Holder of <span class="hl-green">30+ global certifications</span> with hands-on experience across multiple internships &amp; national hackathon victories.
+          </p>
+
+          <div class="hero-meta-checks">
+            <div class="meta-item"><span class="bullet">[x]</span> <span class="label">LOCATION:</span> <span class="val">Hyderabad, Telangana, India [UTC+5:30]</span></div>
+            <div class="meta-item"><span class="bullet">[x]</span> <span class="label">ACADEMICS:</span> <span class="val">B.Tech Mechatronics (MGIT) + IIT Patna Minor in Agentic AI &amp; Product</span></div>
+            <div class="meta-item"><span class="bullet">[x]</span> <span class="label">EXPERIENCE:</span> <span class="val">4 Internships (AI/ML, Data Analytics, Fundraising, Content)</span></div>
+            <div class="meta-item"><span class="bullet">[x]</span> <span class="label">HONORS:</span> <span class="val">1st Place Hackverse 2.0 Hackathon Winner &amp; Hacksavvy Finalist</span></div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary"><span class="btn-glyph">$</span> ls ~/projects -&gt;</a>
+            <a href="#contact" class="btn btn-ghost">./contact --hire</a>
+            <button class="btn btn-terminal" id="openCliModal"><span class="btn-glyph">&gt;_</span> open_cli_prompt</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- ================= (2) NEOFETCH IDENTITY CARD ================= -->
+      <section id="neofetch" class="shell-section">
+        <div class="cmd-prompt">
+          <span class="prompt-user">bharani</span><span class="prompt-host">~/dev</span> <span class="prompt-glyph">$</span> <span class="cmd-text">neofetch</span>
+        </div>
+
+        <div class="neofetch-card">
+          <!-- Left ASCII Avatar -->
+          <div class="neofetch-avatar-col">
+            <pre class="ascii-avatar">
+  /\_/\  
+ ( o.o ) 
+  &gt; ^ &lt;  
+ /|   |\ 
+(_|___|_)
+ [AGENTS]
+            </pre>
+            <div class="avatar-tag">bharani@dev</div>
+          </div>
+
+          <!-- Right System Info List -->
+          <div class="neofetch-info-col">
+            <div class="neofetch-title">
+              <span class="host-name">bharani</span><span class="at-sym">@</span><span class="sys-name">portfolio</span>
+              <span class="title-dash">----------------------------------</span>
+            </div>
+
+            <div class="neofetch-grid">
+              <div class="n-row"><span class="n-key">OS:</span><span class="n-val">Human v10.4 (Engineer &amp; Agentic AI build)</span></div>
+              <div class="n-row"><span class="n-key">Host:</span><span class="n-val">Hyderabad, IN &amp; Remote</span></div>
+              <div class="n-row"><span class="n-key">Role:</span><span class="n-val">AI/ML Intern, Data Analyst, Cyber Defense</span></div>
+              <div class="n-row"><span class="n-key">Degree:</span><span class="n-val">B.Tech Mechatronics (8.23 CGPA) @ MGIT</span></div>
+              <div class="n-row"><span class="n-key">Minor:</span><span class="n-val">Agentic AI &amp; Product Management @ Masai x IIT Patna</span></div>
+              <div class="n-row"><span class="n-key">Uptime:</span><span class="n-val">4 Internships, 30+ Certs, 2 Hackathon Awards</span></div>
+              <div class="n-row"><span class="n-key">Shell:</span><span class="n-val">zsh, python3, bash, langgraph-cli</span></div>
+              <div class="n-row"><span class="n-key">Stack:</span><span class="n-val">Python, LangChain, LangGraph, SQL, AWS, Java</span></div>
+              <div class="n-row"><span class="n-key">Focus:</span><span class="n-val">Autonomous Agents, Threat Forensics &amp; ML Pipelines</span></div>
+              <div class="n-row"><span class="n-key">Status:</span><span class="n-val amber-status"><span class="status-dot-amber inline"></span> AVAILABLE FOR NEW OPPORTUNITIES</span></div>
+            </div>
+
+            <!-- Terminal Color Swatches -->
+            <div class="color-swatch-strip">
+              <span class="swatch sw-0" title="Black">#00</span>
+              <span class="swatch sw-1" title="Phosphor Green">#01</span>
+              <span class="swatch sw-2" title="Dim Green">#02</span>
+              <span class="swatch sw-3" title="Faint Green">#03</span>
+              <span class="swatch sw-4" title="Amber Accent">#04</span>
+              <span class="swatch sw-5" title="Cyan Glyph">#05</span>
+              <span class="swatch sw-6" title="Sage Text">#06</span>
+              <span class="swatch sw-7" title="Near White">#07</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- ================= (3) WORK GRID: ls -la ~/projects ================= -->
+      <section id="projects" class="shell-section">
+        <div class="cmd-prompt">
+          <span class="prompt-user">bharani</span><span class="prompt-host">~/dev</span> <span class="prompt-glyph">$</span> <span class="cmd-text">ls -la ~/projects # 4 featured builds</span>
+        </div>
+
+        <div class="section-header-meta">
+          <span class="sec-label">&gt; selected work &amp; hackathons</span>
+          <h2 class="sec-title">Featured Projects &amp; Innovations // drwxr-xr-x</h2>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Card 1 -->
+          <article class="project-card">
+            <div class="card-top-row">
+              <span class="project-filename">spgs-system/</span>
+              <div class="card-meta-right">
+                <span class="star-count">★ 1st Place</span>
+                <span class="file-perm">-rwxr-xr-x</span>
+              </div>
+            </div>
+            <p class="project-desc">
+              National hackathon winning solution built for Hackverse 2.0. Innovated an advanced <span class="hl-green">SPGS system</span> 
+              addressing real-world security and industrial challenges using mechatronics and AI.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag-amber">[hackathon winner]</span>
+              <span class="tag">AI / Systems</span>
+              <span class="tag">Python</span>
+              <span class="tag">Sensors</span>
+            </div>
+            <div class="project-links">
+              <a href="javascript:void(0)" class="proj-link" onclick="openProjectModal('spgs')">&minus;&gt; view details</a>
+              <a href="https://github.com/b34326088" target="_blank" rel="noopener" class="proj-link">&minus;&gt; repository</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card">
+            <div class="card-top-row">
+              <span class="project-filename">review-credibility-ai/</span>
+              <div class="card-meta-right">
+                <span class="star-count">★ 2nd Place</span>
+                <span class="file-perm">-rwxr-xr-x</span>
+              </div>
+            </div>
+            <p class="project-desc">
+              AI-powered browser extension that analyzes e-commerce product credibility by identifying authentic vs. <span class="hl-green">fraudulent customer reviews</span> 
+              in real-time using NLP.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag-amber">[open source]</span>
+              <span class="tag">Browser Ext</span>
+              <span class="tag">GenAI</span>
+              <span class="tag">NLP</span>
+            </div>
+            <div class="project-links">
+              <a href="javascript:void(0)" class="proj-link" onclick="openProjectModal('review')">&minus;&gt; view details</a>
+              <a href="https://github.com/b34326088" target="_blank" rel="noopener" class="proj-link">&minus;&gt; repository</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-card">
+            <div class="card-top-row">
+              <span class="project-filename">health-pulse-watch/</span>
+              <div class="card-meta-right">
+                <span class="star-count">★ Finalist</span>
+                <span class="file-perm">-rwxr-xr-x</span>
+              </div>
+            </div>
+            <p class="project-desc">
+              Developed for Hacksavvy 2k25. Integrated a smart health-monitoring wearable watch to assess, log, and report real-time <span class="hl-green">biometric metrics</span> to a digital app dashboard.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag-amber">[hardware + app]</span>
+              <span class="tag">IoT Telemetry</span>
+              <span class="tag">Data Analysis</span>
+            </div>
+            <div class="project-links">
+              <a href="javascript:void(0)" class="proj-link" onclick="openProjectModal('health')">&minus;&gt; view details</a>
+              <a href="https://github.com/b34326088" target="_blank" rel="noopener" class="proj-link">&minus;&gt; repository</a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="project-card">
+            <div class="card-top-row">
+              <span class="project-filename">agentic-data-pipeline/</span>
+              <div class="card-meta-right">
+                <span class="star-count">★ Production</span>
+                <span class="file-perm">-rwxr-xr-x</span>
+              </div>
+            </div>
+            <p class="project-desc">
+              Autonomous multi-agent workflow system built with <span class="hl-green">LangGraph &amp; Python</span> for automated exploratory data analysis, pattern recognition, and report generation.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag-amber">[agentic ai]</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+            </div>
+            <div class="project-links">
+              <a href="javascript:void(0)" class="proj-link" onclick="openProjectModal('agentic')">&minus;&gt; view details</a>
+              <a href="https://github.com/b34326088" target="_blank" rel="noopener" class="proj-link">&minus;&gt; repository</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- ================= (4) PROFICIENCY: cat stack.txt | sort -r ================= -->
+      <section id="skills" class="shell-section">
+        <div class="cmd-prompt">
+          <span class="prompt-user">bharani</span><span class="prompt-host">~/dev</span> <span class="prompt-glyph">$</span> <span class="cmd-text">cat stack.txt | sort -r</span>
+        </div>
+
+        <div class="section-header-meta">
+          <span class="sec-label">&gt; proficiency breakdown</span>
+          <h2 class="sec-title">Core Competencies &amp; Tooling // self-assessed, verified</h2>
+        </div>
+
+        <div class="skills-panel">
+          <div class="skills-column">
+            <!-- Row 1 -->
+            <div class="skill-row">
+              <span class="skill-label">Python &amp; GenAI</span>
+              <div class="skill-meter-track">
+                <div class="skill-meter-fill" style="width: 95%;"></div>
+              </div>
+              <span class="skill-percent">95%</span>
+            </div>
+            <!-- Row 2 -->
+            <div class="skill-row">
+              <span class="skill-label">LangGraph &amp; Agents</span>
+              <div class="skill-meter-track">
+                <div class="skill-meter-fill" style="width: 90%;"></div>
+              </div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <!-- Row 3 -->
+            <div class="skill-row">
+              <span class="skill-label">Data Analytics / SQL</span>
+              <div class="skill-meter-track">
+                <div class="skill-meter-fill" style="width: 92%;"></div>
+              </div>
+              <span class="skill-percent">92%</span>
+            </div>
+            <!-- Row 4 -->
+            <div class="skill-row">
+              <span class="skill-label">Cybersecurity / Forensics</span>
+              <div class="skill-meter-track">
+                <div class="skill-meter-fill" style="width: 86%;"></div>
+              </div>
+              <span class="skill-percent">86%</span>
+            </div>
+          </div>
+
+          <div class="skills-column">
+            <!-- Row 5 -->
+            <div class="skill-row">
+              <span class="skill-label">Product Management</span>
+              <div class="skill-meter-track">
+                <div class="skill-meter-fill" style="width: 88%;"></div>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <!-- Row 6 -->
+            <div class="skill-row">
+              <span class="skill-label">Prompt Engineering</span>
+              <div class="skill-meter-track">
+                <div class="skill-meter-fill" style="width: 94%;"></div>
+              </div>
+              <span class="skill-percent">94%</span>
+            </div>
+            <!-- Row 7 -->
+            <div class="skill-row">
+              <span class="skill-label">Spring Boot &amp; Java</span>
+              <div class="skill-meter-track">
+                <div class="skill-meter-fill" style="width: 80%;"></div>
+              </div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <!-- Row 8 -->
+            <div class="skill-row">
+              <span class="skill-label">Cloud &amp; DevOps (AWS)</span>
+              <div class="skill-meter-track">
+                <div class="skill-meter-fill" style="width: 84%;"></div>
+              </div>
+              <span class="skill-percent">84%</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- ================= (5) CERTIFICATIONS SECTION: certs --highlight ================= -->
+      <section id="certs" class="shell-section">
+        <div class="cmd-prompt">
+          <span class="prompt-user">bharani</span><span class="prompt-host">~/dev</span> <span class="prompt-glyph">$</span> <span class="cmd-text">certs --highlight # 30+ global credentials</span>
+        </div>
+
+        <div class="section-header-meta">
+          <span class="sec-label">&gt; verified credentials</span>
+          <h2 class="sec-title">Global Industry Certifications // Anthropic, AWS, Oracle, Google</h2>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card">
+            <div class="cert-issuer">Anthropic</div>
+            <div class="cert-name">Claude Code In Action</div>
+            <div class="cert-date">Feb 2026</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">AWS (Amazon Web Services)</div>
+            <div class="cert-name">Cloud Practitioner Essentials</div>
+            <div class="cert-date">Feb 2026</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Oracle University</div>
+            <div class="cert-name">Generative AI Professional</div>
+            <div class="cert-date">Oct 2025</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Databricks</div>
+            <div class="cert-name">Generative AI Fundamentals</div>
+            <div class="cert-date">Feb 2026</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Nvidia</div>
+            <div class="cert-name">Building LLM Apps with Prompt Eng.</div>
+            <div class="cert-date">Oct 2025</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Red Team Leaders</div>
+            <div class="cert-name">Digital Forensics &amp; Incident Investigation</div>
+            <div class="cert-date">Feb 2026</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Google</div>
+            <div class="cert-name">AI Powered Ads &amp; Analytics &amp; Gemini Cert</div>
+            <div class="cert-date">2025 - 2026</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">LangChain Academy</div>
+            <div class="cert-name">LangGraph Essentials - TypeScript</div>
+            <div class="cert-date">Nov 2025</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-issuer">Deloitte / JP Morgan</div>
+            <div class="cert-name">Data Analytics &amp; Software Eng Simulations</div>
+            <div class="cert-date">2025</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- ================= (6) WORK EXPERIENCE: history --internships ================= -->
+      <section id="experience" class="shell-section">
+        <div class="cmd-prompt">
+          <span class="prompt-user">bharani</span><span class="prompt-host">~/dev</span> <span class="prompt-glyph">$</span> <span class="cmd-text">history --internships</span>
+        </div>
+
+        <div class="section-header-meta">
+          <span class="sec-label">&gt; career progression</span>
+          <h2 class="sec-title">Internship &amp; Industry Roles // 4 completed tracks</h2>
+        </div>
+
+        <div class="experience-timeline">
+          <!-- Role 1 -->
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-role">Content Writing Intern</span>
+              <span class="exp-company">@ Purple Financials</span>
+              <span class="exp-period">Apr 2026 - Jun 2026</span>
+            </div>
+            <p class="exp-desc">
+              Authored finance-focused web content, technical blogs, and social engagement strategy for brand management and growth.
+            </p>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-role">Fundraising Intern</span>
+              <span class="exp-company">@ InAmigos</span>
+              <span class="exp-period">Dec 2025 - Apr 2026</span>
+            </div>
+            <p class="exp-desc">
+              Researched and created brand-aligned content to drive fundraising campaigns and digital platform engagement.
+            </p>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-role">AI/ML Growth Intern</span>
+              <span class="exp-company">@ 3SKILL</span>
+              <span class="exp-period">Mar 2026 - Apr 2026</span>
+            </div>
+            <p class="exp-desc">
+              Applied practical core AI/ML concepts, performed data preprocessing, model building, and python evaluation pipelines.
+            </p>
+          </div>
+
+          <!-- Role 4 -->
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-role">Data Analyst Intern</span>
+              <span class="exp-company">@ upDt</span>
+              <span class="exp-period">Oct 2025 - Dec 2025</span>
+            </div>
+            <p class="exp-desc">
+              Conducted exploratory data analysis (EDA) on large datasets, cleaned data, and generated visualization dashboards for business intelligence.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- ================= (7) CONTACT CTA: ./contact --hire ================= -->
+      <section id="contact" class="shell-section">
+        <div class="cmd-prompt">
+          <span class="prompt-user">bharani</span><span class="prompt-host">~/dev</span> <span class="prompt-glyph">$</span> <span class="cmd-text">./contact --hire</span>
+        </div>
+
+        <div class="contact-cta-panel">
+          <h2 class="contact-headline">
+            Let's build <span class="hl-green">intelligent AI systems</span> together.
+          </h2>
+          
+          <p class="contact-sub">
+            Open for full-time roles, AI/ML research internships, data analytics contracts, and technical product leadership.
+          </p>
+
+          <!-- Interactive Command Copy Box -->
+          <div class="command-copy-box" id="cmdBox" title="Click to copy email command">
+            <span class="cmd-box-prefix">$</span>
+            <span class="cmd-box-text">mail b34326088@gmail.com</span>
+            <span class="blinking-block-caret"></span>
+            <span class="copy-badge" id="copyBadge">Click to copy</span>
+          </div>
+
+          <!-- Social Pills -->
+          <div class="social-pills-row">
+            <a href="mailto:b34326088@gmail.com" class="social-pill">&minus;&gt; email</a>
+            <a href="tel:+918790999134" class="social-pill">&minus;&gt; phone: +91 8790999134</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-pill">&minus;&gt; linkedin</a>
+            <a href="https://github.com/b34326088" target="_blank" rel="noopener" class="social-pill">&minus;&gt; github</a>
+            <a href="javascript:void(0)" class="social-pill" onclick="downloadResume()">&minus;&gt; CV.pdf</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shell Echo Footer -->
+    <footer class="terminal-footer">
+      <div class="footer-left">
+        <span class="footer-cmd">$ echo "&copy; 2026 M. Sai Sri Bharani, built in the terminal, shipped fast"</span>
+        <span class="blinking-block-caret small"></span>
+      </div>
+      <div class="footer-right">
+        <span class="git-status">last commit: 2h ago, main@a1f9e2c, uptime 99.98%</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Terminal Prompt Modal -->
+  <div class="cli-modal-overlay" id="cliModal">
+    <div class="cli-modal-content">
+      <div class="cli-modal-header">
+        <span class="cli-modal-title">INTERACTIVE REPL TERMINAL SESSION [SHELL 2.0]</span>
+        <button class="cli-modal-close" id="closeCliModal">&times;</button>
+      </div>
+      <div class="cli-terminal-screen" id="cliScreen">
+        <div class="cli-line">Welcome to Bharani's Terminal Shell v2.4 (Type <span class="hl-green">help</span> to list commands)</div>
+      </div>
+      <div class="cli-input-line">
+        <span class="prompt-user">bharani</span><span class="prompt-host">~/dev</span> <span class="prompt-glyph">$</span>
+        <input type="text" id="cliInput" autocomplete="off" spellcheck="false" placeholder="type 'help', 'whoami', 'projects', 'skills', 'clear'..." autofocus>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div class="project-modal-overlay" id="projectModal">
+    <div class="project-modal-content">
+      <div class="project-modal-header">
+        <span class="project-modal-title" id="pModalTitle">project_spec/</span>
+        <button class="project-modal-close" id="closeProjectModal">&times;</button>
+      </div>
+      <div class="project-modal-body" id="pModalBody">
+        <!-- Content inserted dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
